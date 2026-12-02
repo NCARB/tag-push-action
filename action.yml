@@ -20,7 +20,7 @@ outputs:
 runs:
   using: "composite"
   steps:
-    - uses: ncarb/build-info-action@v2
+    - uses: ncarb/build-info-action@v3
       id: tag-push-build-info
       # https://docs.aws.amazon.com/AmazonECR/latest/userguide/image-retag.html
     - name: tag and push images
